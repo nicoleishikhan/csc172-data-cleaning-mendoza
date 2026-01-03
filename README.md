@@ -30,3 +30,6 @@ df = df.drop_duplicates()
 Q1 = df["Age"].quantile(0.25)
 Q3 = df["Age"].quantile(0.75)
 IQR = Q3 - Q1
+
+# csc172-data-cleaning-mendoza
+CSC172 Assignment 0: Data cleaning using Pandas with AI-assisted code generation.
